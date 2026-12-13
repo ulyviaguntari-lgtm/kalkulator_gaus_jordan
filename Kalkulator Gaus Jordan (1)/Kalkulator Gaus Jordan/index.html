@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Gauss-Jordan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Kalkulator Gauss-Jordan</h1>
+        <p>Aplikasi Penyelesaian Sistem Persamaan Linear</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+
+            <h2>Input Sistem Persamaan Linear</h2>
+
+            <p class="deskripsi">
+                Pilih jumlah variabel, kemudian masukkan koefisien dan konstanta.
+            </p>
+
+            <div class="form-group">
+                <label for="jumlah">Jumlah Variabel:</label>
+
+                <select id="jumlah" onchange="buatMatriks()">
+                    <option value="2">2 Variabel</option>
+                    <option value="3" selected>3 Variabel</option>
+                    <option value="4">4 Variabel</option>
+                    <option value="5">5 Variabel</option>
+                    <option value="6">6 Variabel</option>
+                </select>
+            </div>
+
+            <h3>Masukkan Koefisien Persamaan</h3>
+
+            <!-- TEMPAT INPUT MATRIKS -->
+            <div id="matriks-input"></div>
+
+            <div class="button-group">
+                <button class="btn-primary" onclick="hitungGaussJordan()">
+                    Hitung Gauss-Jordan
+                </button>
+
+                <button class="btn-reset" onclick="resetForm()">
+                    Reset
+                </button>
+            </div>
+
+        </section>
+
+        <!-- HASIL PERHITUNGAN -->
+        <section id="hasil" class="card hasil-card"></section>
+
+        <!-- HASIL AKHIR -->
+        <section id="hasil-akhir" class="card hasil-card"></section>
+
+        <!-- LANGKAH PERHITUNGAN -->
+        <section id="langkah" class="card langkah-card"></section>
+
+    </main>
+
+    <footer>
+        Website Kalkulator SPL Metode Gauss-Jordan
+    </footer>
+
+    <script>
+        // Membuat input matriks otomatis saat halaman pertama dibuka
+        document.addEventListener("DOMContentLoaded", function () {
+            buatMatriks();
+        });
+    </script>
+
+</body>
+</html>

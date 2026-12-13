@@ -1,0 +1,285 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #1769aa;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.card h2 {
+    color: #1769aa;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 20px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+select {
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.matrix {
+    display: grid;
+    gap: 10px;
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+.matrix-row {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(48px, 1fr));
+    gap: 8px;
+    min-width: 0;
+}
+
+.matrix input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 5px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.matrix input:focus {
+    outline: 2px solid #1769aa;
+    border-color: #1769aa;
+}
+
+.matrix .konstanta {
+    border-left: 3px solid #f28c28;
+}
+
+.tombol {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    background: #1769aa;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #104d80;
+}
+
+button.reset {
+    background: #64748b;
+}
+
+button.reset:hover {
+    background: #475569;
+}
+
+.hasil {
+    line-height: 1.8;
+}
+
+.hasil h3 {
+    margin: 25px 0 15px;
+}
+
+.step {
+    background: #f8fafc;
+    border-left: 4px solid #1769aa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+.matrix-table {
+    border-collapse: collapse;
+    margin: 12px 0;
+}
+
+.matrix-table td {
+    padding: 8px 13px;
+    border: 1px solid #cbd5e1;
+    text-align: center;
+    min-width: 45px;
+}
+
+.matrix-table td:last-child {
+    border-left: 3px solid #f28c28;
+}
+
+.solusi {
+    background: #eaf4ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.error {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 16px;
+    }
+
+    .matrix-row {
+        gap: 4px;
+    }
+
+    .matrix input {
+        font-size: 14px;
+        padding: 10px 2px;
+    }
+}
+
+/* TABEL INPUT MATRIKS */
+.matrix-input-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 8px;
+    margin: 15px 0 20px;
+}
+
+.matrix-input-table th {
+    padding: 10px;
+    color: #1769aa;
+    font-weight: bold;
+    text-align: center;
+}
+
+.matrix-input-table td {
+    padding: 0;
+}
+
+.matrix-input {
+    width: 100%;
+    min-width: 45px;
+    box-sizing: border-box;
+    padding: 12px 5px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 16px;
+    outline: none;
+}
+
+.matrix-input:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 4px rgba(23, 105, 170, 0.3);
+}
+
+.konstanta-cell {
+    border-left: 2px solid #1769aa !important;
+}
+
+.matrix-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    width: 100%;
+    text-align: center;
+}
+
+.matrix-table td {
+    padding: 12px;
+    border: 1px solid #d5dce5;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.form-group select {
+    padding: 12px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.langkah-item {
+    padding: 20px;
+    margin: 15px 0;
+    background: #fff;
+    border: 1px solid #e0e5eb;
+    border-radius: 10px;
+}
+
+.langkah-item h3 {
+    color: #1769aa;
+}
+
+.hasil-error {
+    color: #d93025;
+    font-weight: bold;
+}
+
+.solusi-container {
+    padding: 15px;
+    background: #eef6ff;
+    border-radius: 8px;
+}
